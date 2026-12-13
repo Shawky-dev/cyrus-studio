@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Cyrus Studio
+Comment=Configure K681 keyboard lighting
+Exec=cyrus-studio
+Icon=cyrus-studio
+Categories=Settings;HardwareSettings;
+Keywords=keyboard;rgb;lighting;k681;redragon;
